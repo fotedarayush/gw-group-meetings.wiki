@@ -1,0 +1,8 @@
+<h1><span>Important Deadlines</span></h1><p><span>A central tracker for upcoming academic, research, and administrative deadlines relevant to the Gravitational-Wave Research Group.</span></p><p><strong><span>Last updated:</span></strong><span> 18 November 2026</span></p><div><hr></div><h2><span>📅 Upcoming Deadlines</span></h2>
+Deadline | Event / Opportunity | Category | Action Required | Status
+-- | -- | -- | -- | --
+YYYY-MM-DD | Conference name | Conference | Abstract submission | 🟢 Open
+YYYY-MM-DD | Workshop name | Workshop | Registration | 🟡 Upcoming
+YYYY-MM-DD | Fellowship name | Funding | Application | 🟡 Upcoming
+
+<h2><span>🎓 Funding, Fellowships &amp; Opportunities</span></h2><p><span>Track PhD opportunities, research visits, postdoctoral positions, fellowships, and grant deadlines.</span></p><p><em><span>No confirmed deadlines added yet.</span></em></p><h2><span>✅ Completed / Past Deadlines</span></h2><p><span>Move completed or expired entries here to preserve a historical record.</span></p><p><em><span>No archived deadlines yet.</span></em></p><div><hr></div><h3><span>Guidelines</span></h3><ul><li><p><span>Keep upcoming deadlines in chronological order.</span></p></li><li><p><span>Include links to official announcements whenever possible.</span></p></li><li><p><span>Specify the time zone for deadlines with a submission cutoff time.</span></p></li><li><p><span>Use </span><strong><span>Open</span></strong><span>, </span><strong><span>Upcoming</span></strong><span>, </span><strong><span>Submitted</span></strong><span>, or </span><strong><span>Closed</span></strong><span> for status.</span></p></li><li><p><span>Update this page during the weekly group meeting.</span></p></li></ul>
