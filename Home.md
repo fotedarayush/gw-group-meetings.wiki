@@ -22,6 +22,15 @@ Welcome to the **GW Group meeting hub** — a shared record of our weekly discus
 | [[Next discussion title|Next-Discussion]] | [[Opportunities|Opportunities]] |
 | [[Announcements|Announcements]] | [[GW group website|GW-Group-Website]] |
 
+
+## 📅 Upcoming Deadlines
+
+Check the latest conference, workshop, publication,
+and funding deadlines.
+
+**[[View All Important Deadlines|Important-Deadlines]]**
+
+
 ## Current research themes
 
 The group can use this space to track recurring topics such as neutron-star equations of state, mass–radius relations, tidal deformability and Love numbers, gravitational-wave observations, and related theoretical work. Update these themes as projects evolve.
