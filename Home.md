@@ -1,48 +1,90 @@
-# Gravitational-Wave Group | Weekly Meetings
+# Gravitational-Wave Research Group
 
-Welcome to the **GW Group meeting hub** — a shared record of our weekly discussions, research progress, upcoming events, and useful resources.
+**Weekly Meetings · Research Discussions · Group Resources**
 
-> **Purpose:** Keep meeting notes easy to find, follow up on agreed actions, and maintain a curated research knowledge base.
-
-## At a glance
-
-| | Latest information |
-|---|---|
-| **Next meeting** | Date/time: **To be confirmed** · Location / video link: **Shared internally** |
-| **Next discussion** | [[View topic and agenda|Next-Discussion]] |
-| **Recent meeting minutes** | [[Meeting archive|Meeting-Minutes]] |
-| **Action items** | [[Open tasks and owners|Action-Items]] |
-
-## Explore the wiki
-
-| Meetings & group coordination | Research & professional development |
-|---|---|
-| [[Meeting minutes|Meeting-Minutes]] | [[Important papers|Important-Papers]] |
-| [[Meeting recordings|Meeting-Recordings]] | [[Conferences & workshops|Conferences-and-Workshops]] |
-| [[Next discussion title|Next-Discussion]] | [[Opportunities|Opportunities]] |
-| [[Announcements|Announcements]] | [[GW group website|GW-Group-Website]] |
-
-
-## 📅 Upcoming Deadlines
-
-Check the latest conference, workshop, publication,
-and funding deadlines.
-
-**[[View All Important Deadlines|Important-Deadlines]]**
-
-
-## Current research themes
-
-The group can use this space to track recurring topics such as neutron-star equations of state, mass–radius relations, tidal deformability and Love numbers, gravitational-wave observations, and related theoretical work. Update these themes as projects evolve.
-
-## How we use this wiki
-
-1. **Before each meeting:** Set the topic and agenda on [[Next Discussion|Next-Discussion]]; add pre-reading links.
-2. **During/after the meeting:** Create one dated minutes page using the [[minutes template|Meeting-Minutes-TEMPLATE]].
-3. **After the meeting:** Add the minutes to [[Meeting Minutes|Meeting-Minutes]], update [[Action Items|Action-Items]], and link a recording if participants have agreed to share one.
-4. **As new resources arise:** Update [[Important Papers|Important-Papers]], [[Conferences & Workshops|Conferences-and-Workshops]], [[Announcements|Announcements]], and [[Opportunities|Opportunities]].
-
-**First time editing?** Read [[How to Contribute|How-to-Contribute]].
+Welcome to the Gravitational-Wave Research Group's shared meeting hub. This page collects meeting information, research updates, useful resources, and opportunities in one place.
 
 ---
-*Maintained by members of the gravitational-wave research group. Avoid posting confidential material in a public wiki.*
+
+**Quick navigation:** [Next Discussion](#next-discussion) · [Announcements](#announcements) · [Important Deadlines](#important-deadlines) · [Meeting Minutes](#meeting-minutes) · [Meeting Recordings](#meeting-recordings) · [Important Papers](#important-papers) · [Conferences & Workshops](#conferences--workshops) · [Opportunities](#opportunities) · [GW Group Website](#gw-group-website)
+
+---
+
+## Next Discussion
+
+| Detail | Information |
+| --- | --- |
+| **Date & time** | To be announced |
+| **Topic** | To be announced |
+| **Presenter / discussion lead** | To be announced |
+| **Meeting link** | To be added |
+
+**Agenda:** To be added.
+
+**Suggested reading:** To be added.
+
+---
+
+## Announcements
+
+_No announcements yet._
+
+---
+
+## Important Deadlines
+
+| Deadline | Event / Task | Details / Link |
+| --- | --- | --- |
+| — | No deadlines added yet | — |
+
+---
+
+## Meeting Minutes
+
+| Date | Discussion topic | Summary / Notes |
+| --- | --- | --- |
+| — | No meetings added yet | — |
+
+---
+
+## Meeting Recordings
+
+| Date | Topic | Recording / Slides |
+| --- | --- | --- |
+| — | No recordings added yet | — |
+
+_Only share recordings where participants have agreed and access permissions are appropriate._
+
+---
+
+## Important Papers
+
+| Paper | Authors / Year | Topic | Link |
+| --- | --- | --- | --- |
+| — | — | No papers added yet | — |
+
+---
+
+## Conferences & Workshops
+
+| Event | Date / Location | Details / Registration |
+| --- | --- | --- |
+| — | No events added yet | — |
+
+---
+
+## Opportunities
+
+| Opportunity | Institution / Details | Deadline / Link |
+| --- | --- | --- |
+| — | No opportunities added yet | — |
+
+---
+
+## GW Group Website
+
+_Official group website link to be added._
+
+---
+
+*Maintained by the Gravitational-Wave Research Group.*
