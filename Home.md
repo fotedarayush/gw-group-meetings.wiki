@@ -4,9 +4,8 @@
 
 Welcome to the Gravitational-Wave Research Group's shared meeting hub. This page collects meeting information, research updates, useful resources, and opportunities in one place.
 
----
 
-**Quick navigation:** [Next Discussion](#next-discussion) · [Announcements](#announcements) · [Important Deadlines](#important-deadlines) · [Meeting Minutes](#meeting-minutes) · [Meeting Recordings](#meeting-recordings) · [Important Papers](#important-papers) · [Conferences & Workshops](#conferences--workshops) · [Opportunities](#opportunities) · [GW Group Website](#gw-group-website)
+
 
 ---
 
